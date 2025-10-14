@@ -168,6 +168,9 @@ namespace Catalogo_de_Comercio
                     cmbCategoria.SelectedValue = articulo.Categoria.Id;
                     cmbMarca.SelectedValue = articulo.Marca.Id;
                 }
+                //Elimino la opcion que los cmb sean editables
+                cmbCategoria.DropDownStyle = ComboBoxStyle.DropDownList;
+                cmbMarca.DropDownStyle = ComboBoxStyle.DropDownList;
             }
             catch (Exception ex)
             {
