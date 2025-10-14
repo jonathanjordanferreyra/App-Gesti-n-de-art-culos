@@ -95,7 +95,7 @@
             this.MaximumSize = new System.Drawing.Size(445, 453);
             this.MinimumSize = new System.Drawing.Size(445, 453);
             this.Name = "frmAltaMarca";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.WindowsDefaultBounds;
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Nueva Marca";
             this.ResumeLayout(false);
             this.PerformLayout();

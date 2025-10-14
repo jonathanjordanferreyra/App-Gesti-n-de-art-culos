@@ -175,6 +175,7 @@
             // 
             this.cmbCategoria.BackColor = System.Drawing.Color.OldLace;
             this.cmbCategoria.Cursor = System.Windows.Forms.Cursors.Help;
+            this.cmbCategoria.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbCategoria.FormattingEnabled = true;
             this.cmbCategoria.Location = new System.Drawing.Point(361, 284);
             this.cmbCategoria.Name = "cmbCategoria";
@@ -185,6 +186,7 @@
             // 
             this.cmbMarca.BackColor = System.Drawing.Color.OldLace;
             this.cmbMarca.Cursor = System.Windows.Forms.Cursors.Help;
+            this.cmbMarca.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbMarca.FormattingEnabled = true;
             this.cmbMarca.Location = new System.Drawing.Point(361, 333);
             this.cmbMarca.Name = "cmbMarca";

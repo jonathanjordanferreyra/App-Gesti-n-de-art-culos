@@ -28,6 +28,11 @@ namespace Catalogo_de_Comercio
             dgvArticulos.DataSource = listaArticulo;
             pbxArticulo.Load(listaArticulo[0].ImagenUrl);
 
+            if (dgvArticulos.Columns["Precio"] != null)
+            {
+                dgvArticulos.Columns["Precio"].DefaultCellStyle.Format = "N2";
+                dgvArticulos.Columns["Precio"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleRight;
+            }
             OcultarColumnas();
             cboCampo.Items.Add("Código");
             cboCampo.Items.Add("Nombre");
@@ -55,7 +60,7 @@ namespace Catalogo_de_Comercio
                     txtCodigo.Text = seleccionado.Codigo;
                     txtDescripcion.Text = seleccionado.Descripcion;
                     txtNombre.Text = seleccionado.Nombre;
-                    txtPrecio.Text = seleccionado.Precio.ToString();
+                    txtPrecio.Text = seleccionado.Precio.ToString("N2");
                 }
             }
             catch (Exception ex)
@@ -89,6 +94,11 @@ namespace Catalogo_de_Comercio
                 ArticuloNegocio negocio = new ArticuloNegocio();
                 dgvArticulos.DataSource = negocio.Listar();
                 OcultarColumnas();
+                if (dgvArticulos.Columns["Precio"] != null)
+                {
+                    dgvArticulos.Columns["Precio"].DefaultCellStyle.Format = "N2";
+                    dgvArticulos.Columns["Precio"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleRight;
+                }
             }
             catch (Exception ex) 
             {
