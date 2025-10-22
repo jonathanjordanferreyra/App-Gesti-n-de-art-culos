@@ -38,4 +38,4 @@ $ git clone
 👨‍💻 Autor
 Jonathan Jordán Ferreyra
 Estudiante de Desarrollo de Software
-www.linkedin.com/in/jonathan-jordan-ferreyra-a7a161366 | jonathanjordanf3@gmail.com
+https://www.linkedin.com/in/jonathanjordanferreyra/ | jonathanjordanf3@gmail.com
